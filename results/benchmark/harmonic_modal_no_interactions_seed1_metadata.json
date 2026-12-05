@@ -1,0 +1,11 @@
+{
+  "output_rms_scale": [
+    0.7055185437202454,
+    0.7846216559410095
+  ],
+  "best_step": 2500,
+  "selection_metric": "interpolation_validation_scaled_mse",
+  "model": "modal_no_interactions",
+  "seed": 1,
+  "system": "harmonic"
+}

@@ -1,0 +1,13 @@
+{
+  "output_rms_scale": [
+    0.5081901550292969,
+    0.49204227328300476,
+    0.6462520956993103,
+    0.6354153156280518
+  ],
+  "best_step": 2500,
+  "selection_metric": "interpolation_validation_scaled_mse",
+  "model": "modal_no_interactions",
+  "seed": 0,
+  "system": "coupled"
+}

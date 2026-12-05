@@ -1,0 +1,11 @@
+{
+  "output_rms_scale": [
+    0.7394304275512695,
+    0.9110578298568726
+  ],
+  "best_step": 2400,
+  "selection_metric": "interpolation_validation_scaled_mse",
+  "model": "siren",
+  "seed": 2,
+  "system": "wave"
+}

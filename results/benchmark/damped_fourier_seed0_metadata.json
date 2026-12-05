@@ -1,0 +1,11 @@
+{
+  "output_rms_scale": [
+    0.5125939846038818,
+    0.5554771423339844
+  ],
+  "best_step": 2500,
+  "selection_metric": "interpolation_validation_scaled_mse",
+  "model": "fourier",
+  "seed": 0,
+  "system": "damped"
+}
